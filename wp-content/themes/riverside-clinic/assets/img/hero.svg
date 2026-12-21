@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 460" role="img" aria-label="">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#DFF0EE"/><stop offset="1" stop-color="#F7EEE9"/></linearGradient></defs>
+<rect x="20" y="20" width="520" height="420" rx="48" fill="url(#g)"/>
+<circle cx="430" cy="110" r="56" fill="#E2684A" opacity=".18"/>
+<path d="M40 360c60-40 120-40 180 0s120 40 180 0 100-30 140-10v70H40z" fill="#0F6E6E" opacity=".10"/>
+<path d="M40 388c60-34 120-34 180 0s120 34 180 0 100-26 140-8" stroke="#0F6E6E" stroke-width="4" fill="none" opacity=".35"/>
+<g transform="translate(92 92)">
+<rect width="236" height="210" rx="22" fill="#fff" stroke="#DCE5E4" stroke-width="2"/>
+<rect width="236" height="52" rx="22" fill="#0F6E6E"/><rect y="30" width="236" height="22" fill="#0F6E6E"/>
+<text x="20" y="34" font-family="system-ui,Segoe UI,Arial" font-size="17" font-weight="700" fill="#fff">Book online</text>
+<rect x="20" y="72" width="40" height="28" rx="8" fill="#F2F7F6" stroke="#DCE5E4"/><rect x="72" y="72" width="40" height="28" rx="8" fill="#F2F7F6" stroke="#DCE5E4"/><rect x="124" y="72" width="40" height="28" rx="8" fill="#F2F7F6" stroke="#DCE5E4"/><rect x="176" y="72" width="40" height="28" rx="8" fill="#F2F7F6" stroke="#DCE5E4"/><rect x="20" y="112" width="40" height="28" rx="8" fill="#F2F7F6" stroke="#DCE5E4"/><rect x="72" y="112" width="40" height="28" rx="8" fill="#F2F7F6" stroke="#DCE5E4"/><rect x="124" y="112" width="40" height="28" rx="8" fill="#E2684A" stroke="#DCE5E4"/><rect x="176" y="112" width="40" height="28" rx="8" fill="#F2F7F6" stroke="#DCE5E4"/><rect x="20" y="152" width="40" height="28" rx="8" fill="#F2F7F6" stroke="#DCE5E4"/><rect x="72" y="152" width="40" height="28" rx="8" fill="#F2F7F6" stroke="#DCE5E4"/><rect x="124" y="152" width="40" height="28" rx="8" fill="#F2F7F6" stroke="#DCE5E4"/><rect x="176" y="152" width="40" height="28" rx="8" fill="#F2F7F6" stroke="#DCE5E4"/>
+</g>
+<g transform="translate(330 220)">
+<rect width="150" height="118" rx="20" fill="#fff" stroke="#DCE5E4" stroke-width="2"/>
+<circle cx="40" cy="44" r="20" fill="#F2F7F6" stroke="#0F6E6E" stroke-width="3"/>
+<path d="M30 44h20M40 34v20" stroke="#0F6E6E" stroke-width="4" stroke-linecap="round"/>
+<rect x="70" y="34" width="60" height="9" rx="4" fill="#DCE5E4"/><rect x="70" y="50" width="42" height="9" rx="4" fill="#DCE5E4"/>
+<rect x="20" y="80" width="110" height="20" rx="10" fill="#0F6E6E"/>
+<text x="75" y="94" text-anchor="middle" font-family="system-ui,Segoe UI,Arial" font-size="11" font-weight="700" fill="#fff">Script ready</text>
+</g>
+<g transform="translate(400 70)"><path d="M30 52S4 36 4 20a13 13 0 0 1 26-4 13 13 0 0 1 26 4c0 16-26 32-26 32z" fill="#E2684A"/></g>
+</svg>

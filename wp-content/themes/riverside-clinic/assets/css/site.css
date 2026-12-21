@@ -1,0 +1,147 @@
+/* Riverside Clinic Demo: component styles. Colours come from theme.json presets. */
+
+:root {
+	--rc-primary: var(--wp--preset--color--primary);
+	--rc-primary-dark: var(--wp--preset--color--primary-dark);
+	--rc-accent: var(--wp--preset--color--accent);
+	--rc-ink: var(--wp--preset--color--ink);
+	--rc-muted: var(--wp--preset--color--muted);
+	--rc-line: var(--wp--preset--color--line);
+	--rc-soft: var(--wp--preset--color--soft);
+	--rc-alert: var(--wp--preset--color--alert);
+	--rc-radius: 14px;
+}
+
+body { -webkit-font-smoothing: antialiased; }
+main#main { margin-block-start: 0; }
+.wp-site-blocks > * + * { margin-block-start: 0; }
+.rc-muted, .rc-muted * { color: var(--rc-muted); font-size: 0.9rem; }
+.rc-eyebrow { color: var(--rc-primary); font-weight: 600; text-transform: uppercase; letter-spacing: .06em; font-size: .85rem; }
+.rc-lead { font-size: 1.15rem; color: var(--rc-muted); }
+
+/* Header ------------------------------------------------------------------ */
+.rc-header { position: sticky; top: 0; z-index: 50; background: #fff; box-shadow: 0 1px 0 var(--rc-line); }
+.rc-topbar { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; justify-content: center; padding: .45rem 1.25rem; background: var(--rc-primary-dark); color: #fff; font-size: .85rem; }
+.rc-topbar a { color: #fff; text-decoration: none; }
+.rc-topbar a:hover { text-decoration: underline; }
+.rc-topbar__em { font-weight: 600; }
+.rc-header__main { max-width: 1180px; margin: 0 auto; padding: .75rem 1.25rem; align-items: center; }
+.rc-logo img { display: block; height: 44px; width: auto; }
+.rc-nav a { font-weight: 600; color: var(--rc-ink); text-decoration: none; }
+.rc-nav a:hover { color: var(--rc-primary); }
+.rc-header .rc-actions--header { max-width: 1180px; margin: 0 auto; padding: 0 1.25rem .75rem; justify-content: flex-end; }
+.rc-header .rc-actions--header .rc-btn { padding: .45rem 1rem; font-size: .9rem; }
+
+/* Buttons ----------------------------------------------------------------- */
+.rc-actions { display: flex; flex-wrap: wrap; gap: .6rem; }
+.rc-btn { display: inline-block; padding: .75rem 1.35rem; border-radius: 999px; font-weight: 600; text-decoration: none; border: 2px solid transparent; line-height: 1.2; cursor: pointer; font-size: 1rem; }
+.rc-btn--primary { background: var(--rc-primary); color: #fff; }
+.rc-btn--primary:hover { background: var(--rc-primary-dark); color: #fff; }
+.rc-btn--ghost { border-color: var(--rc-primary); color: var(--rc-primary); background: #fff; }
+.rc-btn--ghost:hover { background: var(--rc-soft); }
+.rc-btn--accent { background: var(--rc-accent); color: #fff; }
+.rc-btn--accent:hover { filter: brightness(.93); color: #fff; }
+.rc-btn:focus-visible, .rc-card a:focus-visible { outline: 3px solid var(--rc-accent); outline-offset: 3px; }
+
+/* Sections ---------------------------------------------------------------- */
+.rc-section { padding-block: clamp(2.5rem, 6vw, 4.5rem); }
+.rc-section--soft { background: var(--rc-soft); border-radius: var(--rc-radius); padding-inline: clamp(1.25rem, 4vw, 3rem); }
+.rc-hero { padding-block: clamp(2.5rem, 7vw, 5rem); }
+.rc-hero__cols { align-items: center; gap: 3rem; }
+.rc-hero__img { width: 100%; height: auto; display: block; }
+.rc-hero h1 { margin-top: .4rem; }
+.rc-info h3 { margin-top: 0; }
+.rc-cta { background: var(--rc-primary); color: #fff; border-radius: var(--rc-radius); padding: clamp(2rem, 5vw, 3.5rem); text-align: center; margin-block: 2rem 4rem; }
+.rc-cta h2, .rc-cta p { color: #fff; }
+.rc-cta .rc-actions { justify-content: center; }
+.rc-cta .rc-btn--primary { background: #fff; color: var(--rc-primary-dark); }
+.rc-cta .rc-btn--ghost { background: transparent; color: #fff; border-color: #fff; }
+.rc-page-hero { background: var(--rc-soft); padding-block: 2.5rem; margin-bottom: 2.5rem; }
+.rc-page-hero h1 { margin: 0; }
+.rc-page-content { padding-bottom: 4rem; }
+
+/* Hours ------------------------------------------------------------------- */
+.rc-hours { margin: 0; display: grid; gap: .35rem; }
+.rc-hours div { display: flex; justify-content: space-between; gap: 1rem; border-bottom: 1px dashed var(--rc-line); padding-bottom: .35rem; }
+.rc-hours dt { font-weight: 600; }
+.rc-hours dd { margin: 0; color: var(--rc-muted); }
+
+/* Cards ------------------------------------------------------------------- */
+.rc-cards { list-style: none; padding: 0; margin: 1.5rem 0; display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+.rc-card { background: #fff; border: 1px solid var(--rc-line); border-radius: var(--rc-radius); transition: transform .15s ease, box-shadow .15s ease; }
+.rc-card:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(15, 110, 110, .10); }
+.rc-card a { display: block; padding: 1.4rem; color: inherit; text-decoration: none; height: 100%; box-sizing: border-box; }
+.rc-card h3 { font-size: 1.15rem; margin: .8rem 0 .4rem; }
+.rc-card p { margin: 0; color: var(--rc-muted); font-size: .95rem; }
+.rc-card__more { display: inline-block; margin-top: .9rem; color: var(--rc-primary); font-weight: 600; }
+.rc-card--doctor a { padding: 0 0 1.2rem; text-align: center; }
+.rc-card--doctor img { width: 100%; height: auto; border-radius: var(--rc-radius) var(--rc-radius) 0 0; display: block; }
+.rc-card--doctor h3, .rc-card--doctor p { padding-inline: 1rem; }
+.rc-card__role { color: var(--rc-primary) !important; font-weight: 600; }
+.rc-card--post { padding: 1.4rem; }
+.rc-doctor { gap: 2.5rem; }
+.rc-doctor-photo { width: 100%; max-width: 320px; height: auto; border-radius: var(--rc-radius); }
+
+/* FAQ --------------------------------------------------------------------- */
+.rc-faq details { border-bottom: 1px solid var(--rc-line); padding: 1rem 0; }
+.rc-faq summary, .wp-block-details summary { font-weight: 600; cursor: pointer; }
+
+/* Tables ------------------------------------------------------------------ */
+.rc-table table { border-collapse: collapse; width: 100%; }
+.rc-table th, .rc-table td { border: 1px solid var(--rc-line); padding: .7rem .9rem; text-align: left; }
+.rc-table thead th { background: var(--rc-soft); }
+
+/* Notices and forms -------------------------------------------------------- */
+.rc-emergency { border-left: 5px solid var(--rc-alert); background: #FEF3F2; padding: 1rem 1.2rem; border-radius: 8px; margin: 1rem 0 1.5rem; }
+.rc-notice { padding: .9rem 1.1rem; border-radius: 8px; margin-bottom: 1rem; }
+.rc-notice--ok { background: #ECFDF3; border: 1px solid #ABEFC6; }
+.rc-notice--err { background: #FEF3F2; border: 1px solid #FECDCA; }
+.rc-form { display: grid; gap: 1rem; }
+.rc-form > * { max-width: 640px; }
+.rc-form__row { display: grid; gap: 1rem; grid-template-columns: 1fr 1fr; }
+.rc-form label { display: grid; gap: .35rem; font-weight: 600; font-size: .95rem; }
+.rc-form input[type=text], .rc-form input[type=tel], .rc-form input[type=email], .rc-form select, .rc-form textarea { font: inherit; font-weight: 400; padding: .7rem .8rem; border: 1px solid #B9C7C6; border-radius: 10px; background: #fff; }
+.rc-form input:focus, .rc-form select:focus, .rc-form textarea:focus { outline: 3px solid rgba(15, 110, 110, .25); border-color: var(--rc-primary); }
+.rc-form__hint { font-size: .9rem; color: var(--rc-muted); margin: 0; }
+.rc-form .rc-check { display: flex; gap: .6rem; align-items: flex-start; font-weight: 400; }
+.rc-form .rc-btn { justify-self: start; }
+.rc-hp { position: absolute !important; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
+/* Footer ------------------------------------------------------------------ */
+.rc-footer { background: var(--rc-ink); color: #DDE7E6; padding: 3.5rem 1.25rem 1.5rem; margin-top: 0; }
+.rc-footer h3 { color: #fff; font-size: 1.05rem; }
+.rc-footer a { color: #fff; }
+.rc-footer .rc-hours dd { color: #B8C7C5; }
+.rc-footer .rc-hours div { border-color: rgba(255,255,255,.12); }
+.rc-footer__links { list-style: none; padding: 0; margin: 0; display: grid; gap: .4rem; }
+.rc-footer__links a { text-decoration: none; }
+.rc-footer__base { border-top: 1px solid rgba(255,255,255,.15); margin-top: 2rem; padding-top: 1.25rem; font-size: .85rem; color: #A9BAB8; }
+.rc-footer__base p { margin: .35rem 0; }
+.rc-social a { text-decoration: none; }
+
+/* Mobile sticky action bar ------------------------------------------------- */
+.rc-mobile-bar { display: none; }
+@media (max-width: 781px) {
+	.rc-header .rc-actions--header { display: none; }
+	.rc-form__row { grid-template-columns: 1fr; }
+	.rc-mobile-bar { display: grid; grid-template-columns: repeat(3, 1fr); position: fixed; bottom: 0; left: 0; right: 0; z-index: 60; background: var(--rc-primary-dark); box-shadow: 0 -4px 16px rgba(0,0,0,.15); }
+	.rc-mobile-bar a { color: #fff; text-align: center; padding: .9rem .5rem; font-weight: 700; text-decoration: none; border-right: 1px solid rgba(255,255,255,.15); }
+	.rc-mobile-bar a:last-child { border-right: 0; }
+	.rc-footer { padding-bottom: 5rem; }
+	.rc-topbar { font-size: .8rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.rc-card { transition: none; }
+	.rc-card:hover { transform: none; }
+}
+
+/* Layout fixes ------------------------------------------------------------ */
+.rc-header, .rc-footer { margin-inline: calc(var(--wp--style--root--padding-left, 1.25rem) * -1); }
+.rc-section .rc-lead { margin-left: 0 !important; }
+.rc-cta { margin-bottom: 4rem !important; }
+.rc-footer .rc-hours div { font-size: .9rem; }
+
+.rc-page-hero.alignfull { margin-inline: calc(var(--wp--style--root--padding-left, 1.25rem) * -1) !important; max-width: none; }
+.rc-doctor > .wp-block-column:first-child { flex-basis: 34% !important; flex-grow: 0; }
+.rc-form .rc-check span { flex: 1; }
